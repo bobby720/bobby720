@@ -1,23 +1,23 @@
 <h1 align="center">Eswarasai Marre</h1>
 <p align="center">AI Application Architect Enthusiast · Full Stack Developer</p>
 
-<!-- Stats & Streak (Replaces Galaxy & Summary) -->
+<!-- Stats & Streak -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bobby720&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Stats" height="165" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=bobby720&show_icons=true&theme=tokyonight&hide_border=true&hide_rank=true" alt="GitHub Stats" height="165" />
   <img src="https://streak-stats.demolab.com/?user=bobby720&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
 </p>
 
 ## Brightest stars
 
-<!-- Top Languages (Replaces Projects Visual) -->
+<!-- Top Languages -->
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bobby720&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=bobby720&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
 </p>
 
-<!-- Pinned Repositories (Free alternative to GitSkins project cards — change repo= to your best repos) -->
+<!-- Pinned Repository (Change repo= to highlight a specific project) -->
 <p align="center">
   <a href="https://github.com/bobby720">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=bobby720&repo=bobby720&theme=tokyonight&hide_border=true" alt="Pinned Repo" />
+    <img src="https://github-readme-stats-sigma-five.vercel.app/api/pin/?username=bobby720&repo=bobby720&theme=tokyonight&hide_border=true" alt="Pinned Repo" />
   </a>
 </p>
 
@@ -35,7 +35,7 @@
 
 ## Activity
 
-<!-- Contribution Graph (Replaces Heatmap) -->
+<!-- Contribution Graph -->
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=bobby720&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 </p>
