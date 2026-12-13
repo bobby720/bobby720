@@ -1,7 +1,7 @@
 <h1 align="center">Eswarasai Marre</h1>
 <p align="center">AI Application Architect Enthusiast · Full Stack Developer</p>
 
-<!-- Stats & Streak -->
+<!-- Stats & Streak --> 
 <p align="center">
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=bobby720&theme=tokyonight" alt="GitHub Profile Summary" />
 </p>
